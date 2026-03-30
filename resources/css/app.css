@@ -1,0 +1,141 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'datatables.net-bs5/css/dataTables.bootstrap5.min.css';
+
+:root {
+    --sidebar-width: 280px;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f5f7fb;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 1.5rem;
+    background:
+        radial-gradient(circle at top left, rgba(59, 130, 246, 0.2), transparent 35%),
+        linear-gradient(135deg, #eef2ff 0%, #f8fafc 40%, #e2e8f0 100%);
+}
+
+.login-panel {
+    width: min(100%, 440px);
+    border: 0;
+    border-radius: 1.25rem;
+}
+
+.admin-shell {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+    background: linear-gradient(180deg, #0f172a 0%, #111827 100%);
+}
+
+.sidebar-brand {
+    margin-bottom: 1.5rem;
+    padding: 0.5rem 0.75rem 1.25rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.sidebar-link,
+.sidebar-sublink {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.7rem 0.85rem;
+    border: 0;
+    border-radius: 0.8rem;
+    background: transparent;
+    color: #e2e8f0;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active,
+.sidebar-sublink:hover,
+.sidebar-sublink.active {
+    background: rgba(59, 130, 246, 0.18);
+    color: #ffffff;
+}
+
+.sidebar-sublink {
+    justify-content: flex-start;
+    margin-top: 0.35rem;
+    color: #cbd5e1;
+}
+
+.content-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.5rem 2rem;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.card {
+    border-radius: 1rem;
+}
+
+.delete-modal-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #b91c1c;
+    background-color: #fee2e2;
+}
+
+.delete-modal-record {
+    padding: 1rem 1.1rem;
+    border: 1px solid #fecaca;
+    border-radius: 0.9rem;
+    background: linear-gradient(180deg, #fff7f7 0%, #fff1f2 100%);
+}
+
+.table > :not(caption) > * > * {
+    vertical-align: middle;
+}
+
+.dt-container .dt-search input {
+    min-width: 15rem;
+}
+
+@media (max-width: 991.98px) {
+    .admin-shell {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .topbar {
+        padding: 1rem 1.25rem;
+    }
+}
